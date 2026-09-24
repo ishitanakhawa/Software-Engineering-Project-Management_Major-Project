@@ -1,0 +1,43 @@
+.page-layout { display: flex; min-height: 100vh; background-color: #f0f2f8; }
+.page-content { margin-left: 240px; padding: 32px 36px; flex: 1; min-width: 0; }
+.page-header { margin-bottom: 28px; }
+.page-title { font-size: 1.7rem; font-weight: 700; color: #1a1d2e; letter-spacing: -0.4px; }
+.page-subtitle { font-size: 0.82rem; color: #8b90a7; margin-top: 3px; }
+
+.complaints-grid { display: grid; grid-template-columns: 1fr 1.8fr; gap: 24px; align-items: start; }
+.card { background: #fff; border-radius: 14px; padding: 26px; box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.04); }
+.card-title { font-size: 1rem; font-weight: 600; color: #1a1d2e; margin-bottom: 20px; }
+
+.complaint-form { display: flex; flex-direction: column; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label { font-size: 0.75rem; font-weight: 600; color: #8b90a7; text-transform: uppercase; letter-spacing: 0.06em; }
+.form-group input, .form-group textarea {
+  padding: 10px 12px; border: 1px solid #e2e6f0; border-radius: 10px; font-size: 0.88rem;
+  color: #1a1d2e; outline: none; background: #fff; resize: vertical; transition: border-color 0.2s, box-shadow 0.2s;
+}
+.form-group input:focus, .form-group textarea:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.08); }
+
+.submit-btn { padding: 11px; background-color: #2563eb; color: white; border: none; border-radius: 10px; cursor: pointer; font-size: 0.9rem; font-weight: 600; }
+.submit-btn:hover:not(:disabled) { background-color: #1d4ed8; }
+.submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.complaints-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.complaint-item { border: 1px solid #e8eaf0; border-radius: 12px; padding: 18px 20px; }
+.complaint-item:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.07); }
+.complaint-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; gap: 12px; }
+.complaint-title { font-size: 0.93rem; font-weight: 600; color: #1a1d2e; margin: 0 0 4px 0; }
+.complaint-meta { font-size: 0.75rem; color: #adb2c7; }
+.complaint-desc { font-size: 0.88rem; color: #6b7280; line-height: 1.6; margin: 0 0 12px; }
+
+.status-pill { font-size: 0.72rem; padding: 3px 10px; border-radius: 20px; font-weight: 600; text-transform: capitalize; white-space: nowrap; flex-shrink: 0; }
+
+.status-actions { display: flex; gap: 8px; margin-top: 10px; }
+.status-btn { padding: 6px 14px; border: none; border-radius: 8px; cursor: pointer; font-size: 0.78rem; font-weight: 600; }
+.status-btn.blue { background: #eff4ff; color: #2563eb; }
+.status-btn.blue:hover { background: #dbeafe; }
+.status-btn.green { background: #f0fdf4; color: #16a34a; }
+.status-btn.green:hover { background: #dcfce7; }
+
+.success-msg { color: #16a34a; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 0.88rem; }
+.error-msg { color: #ef4444; background: #fef2f2; border: 1px solid #fecaca; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 0.88rem; }
+.loading-msg { color: #8b90a7; font-size: 0.88rem; text-align: center; padding: 24px 0; }
