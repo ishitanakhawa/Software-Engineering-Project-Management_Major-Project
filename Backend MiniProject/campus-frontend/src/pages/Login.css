@@ -152,6 +152,19 @@
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
 
+.login-field input[type="password"] {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  padding: 12px 14px;
+}
+
+.login-field input[type="password"]::placeholder {
+  font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: normal;
+}
+
 .login-btn {
   margin-top: 6px;
   padding: 12px;
