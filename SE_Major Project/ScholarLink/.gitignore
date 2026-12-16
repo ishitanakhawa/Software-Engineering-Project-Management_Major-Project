@@ -1,0 +1,40 @@
+# ScholarLink – Python virtual environments
+.venv/
+.venv-test/
+.venv-report/
+venv/
+env/
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test / tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Uploaded documents & runtime data (regenerated / demo artifacts)
+backend/uploads/
+*.db-journal
+*.sqlite3-journal
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Env-specific secrets / local config
+.env
+.env.*
+!.env.example
